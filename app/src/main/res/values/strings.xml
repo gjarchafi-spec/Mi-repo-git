@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Attractive Calculator</string>
+    <string name="toggle_theme">Cambiar tema</string>
+    <string name="clear">Borrar</string>
+    <string name="all_clear">Limpiar todo</string>
+    <string name="equals">Calcular</string>
+    <string name="history">Historial</string>
+    <string name="error">Error</string>
+</resources>
